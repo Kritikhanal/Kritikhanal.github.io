@@ -1,9 +1,652 @@
-<html>
-  <head>
-    <title>Kritima</title>
-  </head>
-  <body>
-    <h1>Site Under Maintenance</h1>
-    <h2>Stay Connected via linkedin</h2>
-  </body>
-</html>
+<!DOCTYPE html>
+<html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kritima Khanal — STEAM Educator &amp; Curriculum Designer</title>
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Fonts: Playfair Display (Editorial Serif) & Plus Jakarta Sans (Clean Modern Body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&amp;family=Plus+Jakarta+Sans:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet">
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest" crossorigin="anonymous"></script>
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            cream: '#F6F2EB',
+            sand: '#EBE5DC',
+            sandDark: '#DFD7CB',
+            charcoal: '#1C1B19',
+            muted: '#5C5852',
+            olive: '#2F3A2B',
+            oliveLight: '#465441',
+          },
+          fontFamily: {
+            serif: ['"Playfair Display"', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    html {
+      scroll-behavior: smooth;
+      background-color: #F6F2EB;
+      color: #1C1B19;
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background-color: #F6F2EB;
+      color: #1C1B19;
+      overflow-x: hidden;
+    }
+
+    /* Subtle rotating editorial stamp */
+    @keyframes slowSpin {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+    .spin-slow {
+      animation: slowSpin 30s linear infinite;
+    }
+
+    /* Custom subtle scrollbar */
+    ::-webkit-scrollbar {
+      width: 7px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #F6F2EB;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #CFC7BA;
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #2F3A2B;
+    }
+  </style>
+<style>*, ::before, ::after{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/* ! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com */*,::after,::before{box-sizing:border-box;border-width:0;border-style:solid;border-color:#e5e7eb}::after,::before{--tw-content:''}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;tab-size:4;font-family:"Plus Jakarta Sans", sans-serif;font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0;padding:0}legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.fixed{position:fixed}.absolute{position:absolute}.relative{position:relative}.sticky{position:sticky}.-top-5{top:-1.25rem}.right-2{right:0.5rem}.top-0{top:0px}.bottom-20{bottom:5rem}.bottom-5{bottom:1.25rem}.right-5{right:1.25rem}.z-20{z-index:20}.z-40{z-index:40}.z-50{z-index:50}.mx-auto{margin-left:auto;margin-right:auto}.mb-6{margin-bottom:1.5rem}.ml-1{margin-left:0.25rem}.mt-1{margin-top:0.25rem}.mt-3\.5{margin-top:0.875rem}.inline-block{display:inline-block}.flex{display:flex}.inline-flex{display:inline-flex}.grid{display:grid}.hidden{display:none}.aspect-\[4\/5\]{aspect-ratio:4/5}.aspect-\[16\/10\]{aspect-ratio:16/10}.h-20{height:5rem}.h-24{height:6rem}.h-3\.5{height:0.875rem}.h-4{height:1rem}.h-5{height:1.25rem}.h-9{height:2.25rem}.h-\[1\.5px\]{height:1.5px}.h-\[1px\]{height:1px}.h-full{height:100%}.w-14{width:3.5rem}.w-20{width:5rem}.w-24{width:6rem}.w-3\.5{width:0.875rem}.w-4{width:1rem}.w-5{width:1.25rem}.w-9{width:2.25rem}.w-full{width:100%}.max-w-2xl{max-width:42rem}.max-w-3xl{max-width:48rem}.max-w-6xl{max-width:72rem}.max-w-sm{max-width:24rem}.flex-1{flex:1 1 0%}.cursor-pointer{cursor:pointer}.scroll-mt-28{scroll-margin-top:7rem}.grid-cols-1{grid-template-columns:repeat(1, minmax(0, 1fr))}.grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.flex-col{flex-direction:column}.flex-wrap{flex-wrap:wrap}.items-start{align-items:flex-start}.items-center{align-items:center}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-1{gap:0.25rem}.gap-1\.5{gap:0.375rem}.gap-10{gap:2.5rem}.gap-2{gap:0.5rem}.gap-3{gap:0.75rem}.gap-4{gap:1rem}.gap-5{gap:1.25rem}.gap-6{gap:1.5rem}.gap-8{gap:2rem}.gap-2\.5{gap:0.625rem}.space-y-1 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.25rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.25rem * var(--tw-space-y-reverse))}.space-y-2 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.5rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.5rem * var(--tw-space-y-reverse))}.space-y-2\.5 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.625rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.625rem * var(--tw-space-y-reverse))}.space-y-20 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(5rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(5rem * var(--tw-space-y-reverse))}.space-y-3 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.75rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.75rem * var(--tw-space-y-reverse))}.space-y-4 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1rem * var(--tw-space-y-reverse))}.space-y-5 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1.25rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1.25rem * var(--tw-space-y-reverse))}.space-y-6 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1.5rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1.5rem * var(--tw-space-y-reverse))}.space-y-8 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(2rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(2rem * var(--tw-space-y-reverse))}.space-y-10 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(2.5rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(2.5rem * var(--tw-space-y-reverse))}.overflow-hidden{overflow:hidden}.rounded-2xl{border-radius:1rem}.rounded-3xl{border-radius:1.5rem}.rounded-full{border-radius:9999px}.rounded-xl{border-radius:0.75rem}.border{border-width:1px}.border-b{border-bottom-width:1px}.border-t{border-top-width:1px}.border-charcoal\/10{border-color:rgb(28 27 25 / 0.1)}.border-charcoal\/15{border-color:rgb(28 27 25 / 0.15)}.border-charcoal\/20{border-color:rgb(28 27 25 / 0.2)}.border-charcoal\/30{border-color:rgb(28 27 25 / 0.3)}.border-charcoal\/35{border-color:rgb(28 27 25 / 0.35)}.border-cream\/15{border-color:rgb(246 242 235 / 0.15)}.border-cream\/20{border-color:rgb(246 242 235 / 0.2)}.border-cream\/40{border-color:rgb(246 242 235 / 0.4)}.bg-charcoal\/20{background-color:rgb(28 27 25 / 0.2)}.bg-cream{--tw-bg-opacity:1;background-color:rgb(246 242 235 / var(--tw-bg-opacity, 1))}.bg-cream\/95{background-color:rgb(246 242 235 / 0.95)}.bg-olive{--tw-bg-opacity:1;background-color:rgb(47 58 43 / var(--tw-bg-opacity, 1))}.bg-olive\/60{background-color:rgb(47 58 43 / 0.6)}.bg-sand{--tw-bg-opacity:1;background-color:rgb(235 229 220 / var(--tw-bg-opacity, 1))}.bg-sand\/60{background-color:rgb(235 229 220 / 0.6)}.bg-sand\/65{background-color:rgb(235 229 220 / 0.65)}.bg-sand\/70{background-color:rgb(235 229 220 / 0.7)}.bg-sand\/75{background-color:rgb(235 229 220 / 0.75)}.bg-sand\/85{background-color:rgb(235 229 220 / 0.85)}.bg-sandDark{--tw-bg-opacity:1;background-color:rgb(223 215 203 / var(--tw-bg-opacity, 1))}.bg-charcoal{--tw-bg-opacity:1;background-color:rgb(28 27 25 / var(--tw-bg-opacity, 1))}.bg-sand\/80{background-color:rgb(235 229 220 / 0.8)}.object-cover{object-fit:cover}.object-top{object-position:top}.p-2\.5{padding:0.625rem}.p-4{padding:1rem}.p-5{padding:1.25rem}.p-7{padding:1.75rem}.p-6{padding:1.5rem}.p-8{padding:2rem}.px-1{padding-left:0.25rem;padding-right:0.25rem}.px-3{padding-left:0.75rem;padding-right:0.75rem}.px-3\.5{padding-left:0.875rem;padding-right:0.875rem}.px-4{padding-left:1rem;padding-right:1rem}.px-5{padding-left:1.25rem;padding-right:1.25rem}.px-6{padding-left:1.5rem;padding-right:1.5rem}.py-1{padding-top:0.25rem;padding-bottom:0.25rem}.py-10{padding-top:2.5rem;padding-bottom:2.5rem}.py-2{padding-top:0.5rem;padding-bottom:0.5rem}.py-2\.5{padding-top:0.625rem;padding-bottom:0.625rem}.py-3{padding-top:0.75rem;padding-bottom:0.75rem}.py-4{padding-top:1rem;padding-bottom:1rem}.pb-4{padding-bottom:1rem}.pt-1{padding-top:0.25rem}.pt-2{padding-top:0.5rem}.pt-3{padding-top:0.75rem}.pt-6{padding-top:1.5rem}.text-left{text-align:left}.font-serif{font-family:"Playfair Display", serif}.text-2xl{font-size:1.5rem;line-height:2rem}.text-3xl{font-size:1.875rem;line-height:2.25rem}.text-5xl{font-size:3rem;line-height:1}.text-\[11px\]{font-size:11px}.text-base{font-size:1rem;line-height:1.5rem}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-sm{font-size:0.875rem;line-height:1.25rem}.text-xl{font-size:1.25rem;line-height:1.75rem}.text-xs{font-size:0.75rem;line-height:1rem}.text-\[10px\]{font-size:10px}.font-bold{font-weight:700}.font-medium{font-weight:500}.font-normal{font-weight:400}.font-semibold{font-weight:600}.uppercase{text-transform:uppercase}.italic{font-style:italic}.leading-\[1\.04\]{line-height:1.04}.leading-\[1\.24\]{line-height:1.24}.leading-relaxed{line-height:1.625}.leading-snug{line-height:1.375}.leading-tight{line-height:1.25}.tracking-\[0\.15em\]{letter-spacing:0.15em}.tracking-\[0\.18em\]{letter-spacing:0.18em}.tracking-\[0\.22em\]{letter-spacing:0.22em}.tracking-\[0\.2em\]{letter-spacing:0.2em}.tracking-tight{letter-spacing:-0.025em}.tracking-wider{letter-spacing:0.05em}.tracking-\[0\.16em\]{letter-spacing:0.16em}.tracking-\[0\.24em\]{letter-spacing:0.24em}.text-charcoal{--tw-text-opacity:1;color:rgb(28 27 25 / var(--tw-text-opacity, 1))}.text-charcoal\/85{color:rgb(28 27 25 / 0.85)}.text-charcoal\/95{color:rgb(28 27 25 / 0.95)}.text-cream{--tw-text-opacity:1;color:rgb(246 242 235 / var(--tw-text-opacity, 1))}.text-muted{--tw-text-opacity:1;color:rgb(92 88 82 / var(--tw-text-opacity, 1))}.text-olive{--tw-text-opacity:1;color:rgb(47 58 43 / var(--tw-text-opacity, 1))}.text-cream\/85{color:rgb(246 242 235 / 0.85)}.text-sand{--tw-text-opacity:1;color:rgb(235 229 220 / var(--tw-text-opacity, 1))}.text-sand\/80{color:rgb(235 229 220 / 0.8)}.antialiased{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}.shadow-md{--tw-shadow:0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 4px 6px -1px var(--tw-shadow-color), 0 2px 4px -2px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-sm{--tw-shadow:0 1px 2px 0 rgb(0 0 0 / 0.05);--tw-shadow-colored:0 1px 2px 0 var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-lg{--tw-shadow:0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 10px 15px -3px var(--tw-shadow-color), 0 4px 6px -4px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-xl{--tw-shadow:0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 20px 25px -5px var(--tw-shadow-color), 0 8px 10px -6px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.backdrop-blur-md{--tw-backdrop-blur:blur(12px);-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.transition{transition-property:color, background-color, border-color, fill, stroke, opacity, box-shadow, transform, filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.selection\:bg-olive *::selection{--tw-bg-opacity:1;background-color:rgb(47 58 43 / var(--tw-bg-opacity, 1))}.selection\:text-cream *::selection{--tw-text-opacity:1;color:rgb(246 242 235 / var(--tw-text-opacity, 1))}.selection\:bg-olive::selection{--tw-bg-opacity:1;background-color:rgb(47 58 43 / var(--tw-bg-opacity, 1))}.selection\:text-cream::selection{--tw-text-opacity:1;color:rgb(246 242 235 / var(--tw-text-opacity, 1))}.hover\:bg-charcoal:hover{--tw-bg-opacity:1;background-color:rgb(28 27 25 / var(--tw-bg-opacity, 1))}.hover\:bg-sand:hover{--tw-bg-opacity:1;background-color:rgb(235 229 220 / var(--tw-bg-opacity, 1))}.hover\:bg-cream\/10:hover{background-color:rgb(246 242 235 / 0.1)}.hover\:bg-olive:hover{--tw-bg-opacity:1;background-color:rgb(47 58 43 / var(--tw-bg-opacity, 1))}.hover\:text-charcoal:hover{--tw-text-opacity:1;color:rgb(28 27 25 / var(--tw-text-opacity, 1))}.hover\:text-white:hover{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.group:hover .group-hover\:border-olive{--tw-border-opacity:1;border-color:rgb(47 58 43 / var(--tw-border-opacity, 1))}.group:hover .group-hover\:bg-olive{--tw-bg-opacity:1;background-color:rgb(47 58 43 / var(--tw-bg-opacity, 1))}.group:hover .group-hover\:text-cream{--tw-text-opacity:1;color:rgb(246 242 235 / var(--tw-text-opacity, 1))}@media (min-width: 640px){.sm\:col-span-2{grid-column:span 2 / span 2}.sm\:block{display:block}.sm\:flex{display:flex}.sm\:grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.sm\:flex-row{flex-direction:row}.sm\:items-center{align-items:center}.sm\:gap-4{gap:1rem}.sm\:space-y-24 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(6rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(6rem * var(--tw-space-y-reverse))}.sm\:p-11{padding:2.75rem}.sm\:p-8{padding:2rem}.sm\:p-9{padding:2.25rem}.sm\:p-12{padding:3rem}.sm\:px-8{padding-left:2rem;padding-right:2rem}.sm\:py-16{padding-top:4rem;padding-bottom:4rem}.sm\:text-3xl{font-size:1.875rem;line-height:2.25rem}.sm\:text-4xl{font-size:2.25rem;line-height:2.5rem}.sm\:text-6xl{font-size:3.75rem;line-height:1}.sm\:text-base{font-size:1rem;line-height:1.5rem}.sm\:text-sm{font-size:0.875rem;line-height:1.25rem}.sm\:text-xs{font-size:0.75rem;line-height:1rem}}@media (min-width: 768px){.md\:flex{display:flex}.md\:hidden{display:none}.md\:grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.md\:grid-cols-3{grid-template-columns:repeat(3, minmax(0, 1fr))}}@media (min-width: 1024px){.lg\:-right-2{right:-0.5rem}.lg\:col-span-1{grid-column:span 1 / span 1}.lg\:col-span-5{grid-column:span 5 / span 5}.lg\:col-span-6{grid-column:span 6 / span 6}.lg\:col-span-7{grid-column:span 7 / span 7}.lg\:grid-cols-12{grid-template-columns:repeat(12, minmax(0, 1fr))}.lg\:grid-cols-5{grid-template-columns:repeat(5, minmax(0, 1fr))}.lg\:grid-cols-4{grid-template-columns:repeat(4, minmax(0, 1fr))}.lg\:items-end{align-items:flex-end}.lg\:justify-end{justify-content:flex-end}.lg\:gap-12{gap:3rem}.lg\:gap-2{gap:0.5rem}.lg\:text-right{text-align:right}.lg\:text-7xl{font-size:4.5rem;line-height:1}.lg\:text-\[2\.15rem\]{font-size:2.15rem}.lg\:text-5xl{font-size:3rem;line-height:1}}</style></head>
+<body class="bg-cream text-charcoal antialiased selection:bg-olive selection:text-cream">
+
+  <!-- STICKY SINGLE-SCROLL NAVIGATION (No Numeric Numbering) -->
+  <header class="sticky top-0 z-40 bg-cream/95 backdrop-blur-md border-b border-charcoal/12">
+    <div class="max-w-6xl mx-auto px-4 sm:px-8 py-4 flex items-center justify-between gap-4">
+      <a href="#home" class="flex items-center gap-3 text-left group">
+        <div class="w-9 h-9 rounded-full border border-charcoal/35 flex items-center justify-center font-serif italic font-semibold text-sm group-hover:bg-olive group-hover:text-cream group-hover:border-olive transition">
+          KK
+        </div>
+        <span class="text-xs sm:text-sm uppercase tracking-[0.22em] font-semibold text-charcoal">Kritima Khanal</span>
+      </a>
+
+      <!-- Desktop Anchor Links -->
+      <nav aria-label="Primary Navigation" class="hidden md:flex items-center gap-1 lg:gap-2">
+        <a href="#about" class="px-3.5 py-2 rounded-full text-xs uppercase tracking-[0.15em] font-medium hover:bg-sand transition">About</a>
+        <a href="#philosophy" class="px-3.5 py-2 rounded-full text-xs uppercase tracking-[0.15em] font-medium hover:bg-sand transition">Philosophy</a>
+        <a href="#academics" class="px-3.5 py-2 rounded-full text-xs uppercase tracking-[0.15em] font-medium hover:bg-sand transition">Academics</a>
+        <a href="#experience" class="px-3.5 py-2 rounded-full text-xs uppercase tracking-[0.15em] font-medium hover:bg-sand transition">Experience</a>
+        <a href="#mentorship" class="px-3.5 py-2 rounded-full text-xs uppercase tracking-[0.15em] font-medium hover:bg-sand transition">Mentorship</a>
+        <a href="#leadership" class="px-3.5 py-2 rounded-full text-xs uppercase tracking-[0.15em] font-medium hover:bg-sand transition">Leadership</a>
+        <a href="#competencies" class="px-3.5 py-2 rounded-full text-xs uppercase tracking-[0.15em] font-medium hover:bg-sand transition">Competencies</a>
+        <a href="#contact" class="ml-1 px-4 py-2 rounded-full text-xs uppercase tracking-[0.15em] font-semibold bg-olive text-cream hover:bg-charcoal transition">Contact</a>
+      </nav>
+
+      <!-- Mobile Menu Button -->
+      <button id="mobileMenuBtn" onclick="toggleMobileMenu()" aria-label="Toggle Menu" class="md:hidden p-2.5 rounded-full border border-charcoal/20 hover:bg-sand transition cursor-pointer">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="menu" aria-hidden="true" class="lucide lucide-menu w-5 h-5"><path d="M4 5h16"></path><path d="M4 12h16"></path><path d="M4 19h16"></path></svg>
+      </button>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobileMenu" class="hidden md:hidden bg-cream border-t border-charcoal/10 px-5 py-4">
+      <div class="grid grid-cols-2 gap-2 text-xs uppercase tracking-wider">
+        <a href="#about" onclick="toggleMobileMenu()" class="px-3.5 py-2.5 rounded-xl hover:bg-sand">About</a>
+        <a href="#philosophy" onclick="toggleMobileMenu()" class="px-3.5 py-2.5 rounded-xl hover:bg-sand">Philosophy</a>
+        <a href="#academics" onclick="toggleMobileMenu()" class="px-3.5 py-2.5 rounded-xl hover:bg-sand">Academics</a>
+        <a href="#experience" onclick="toggleMobileMenu()" class="px-3.5 py-2.5 rounded-xl hover:bg-sand">Experience</a>
+        <a href="#mentorship" onclick="toggleMobileMenu()" class="px-3.5 py-2.5 rounded-xl hover:bg-sand">Mentorship</a>
+        <a href="#leadership" onclick="toggleMobileMenu()" class="px-3.5 py-2.5 rounded-xl hover:bg-sand">Leadership</a>
+        <a href="#competencies" onclick="toggleMobileMenu()" class="px-3.5 py-2.5 rounded-xl hover:bg-sand">Competencies</a>
+        <a href="#contact" onclick="toggleMobileMenu()" class="px-3.5 py-2.5 rounded-xl bg-olive text-cream font-semibold">Contact</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- MAIN CONTINUOUS EDITORIAL SCROLL -->
+  <main class="max-w-6xl mx-auto px-4 sm:px-8 py-10 sm:py-16 space-y-20 sm:space-y-24">
+
+    <!-- HERO SECTION -->
+    <section id="home" class="scroll-mt-28">
+      <div class="flex items-center gap-4 mb-6">
+        <span class="text-[11px] sm:text-xs uppercase tracking-[0.22em] font-semibold text-olive">
+          STEAM Educator &nbsp;|&nbsp; Curriculum Designer &nbsp;|&nbsp; Technology &amp; Learning Enthusiast
+        </span>
+        <div class="h-[1px] bg-charcoal/20 flex-1 hidden sm:block"></div>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+        <!-- Left Column: Editorial Headline & Introduction -->
+        <div class="lg:col-span-7 space-y-6">
+          <h1 class="font-serif text-5xl sm:text-6xl lg:text-7xl font-normal tracking-tight text-charcoal leading-[1.04]">
+            Kritima Khanal
+          </h1>
+
+          <h2 class="font-serif text-2xl sm:text-3xl lg:text-[2.15rem] leading-[1.24] text-charcoal/95 font-normal">
+            Exploring the intersection of <span class="italic text-olive">Technology</span>, <span class="italic text-olive">Creativity</span>, <span class="italic text-olive">Education</span>, and <span class="italic text-olive">Human-Centered Learning</span>.
+          </h2>
+
+          <div class="w-14 h-[1.5px] bg-olive/60"></div>
+
+          <p class="text-sm sm:text-base text-muted leading-relaxed max-w-2xl">
+            I am an educator and technology enthusiast exploring how STEAM education can help learners move beyond simply following instructions toward asking questions, solving problems, creating, and understanding why they learn what they learn.
+          </p>
+
+          <div class="flex flex-wrap items-center gap-3 pt-2">
+            <a href="#mentorship" class="px-6 py-3 rounded-full bg-olive text-cream text-xs uppercase tracking-[0.18em] font-semibold hover:bg-charcoal transition shadow-sm">
+              Mentorship &amp; Workshops
+            </a>
+            <a href="#leadership" class="px-6 py-3 rounded-full border border-charcoal/30 text-charcoal text-xs uppercase tracking-[0.18em] font-semibold hover:bg-sand transition">
+              Leadership &amp; Fellowships
+            </a>
+          </div>
+        </div>
+
+        <!-- Right Column: Hero Portrait Card with Google Drive Image + Multi-Endpoint Fallback -->
+        <div class="lg:col-span-5 relative flex flex-col items-center lg:items-end">
+          <!-- Circular Editorial Seal -->
+          <div class="hidden sm:flex absolute -top-5 right-2 lg:-right-2 z-20 w-24 h-24 rounded-full bg-cream/95 border border-charcoal/20 items-center justify-center shadow-sm">
+            <svg viewBox="0 0 100 100" class="w-20 h-20 spin-slow">
+              <defs>
+                <path id="circlePath" d="M 50, 50 m -36, 0 a 36,36 0 1,1 72,0 a 36,36 0 1,1 -72,0"></path>
+              </defs>
+              <text fill="#2F3A2B" font-size="7.6" font-weight="600" letter-spacing="2.1">
+                <textPath href="#circlePath">CURIOSITY • CREATIVITY • STEAM LEARNING •</textPath>
+              </text>
+            </svg>
+            <span class="absolute font-serif italic font-bold text-base text-charcoal">KK</span>
+          </div>
+
+          <div class="w-full max-w-sm rounded-3xl bg-sand border border-charcoal/15 p-4 shadow-md">
+            <div class="aspect-[4/5] rounded-2xl overflow-hidden bg-sandDark relative border border-charcoal/10">
+              <img src="https://drive.google.com/thumbnail?id=1Mmw8OkK4sZc2eW6NJ_MQjqFKapfkf_Y3&amp;sz=w1200" data-fallback="https://lh3.googleusercontent.com/d/1Mmw8OkK4sZc2eW6NJ_MQjqFKapfkf_Y3" onerror="handleDriveImageFallback(this, 'Kritima Khanal')" alt="Kritima Khanal — STEAM Educator and Curriculum Designer" class="w-full h-full object-cover object-top">
+            </div>
+            <div class="mt-3.5 flex items-center justify-between px-1 text-xs text-muted">
+              <span class="inline-flex items-center gap-1.5 font-medium text-charcoal">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="map-pin" aria-hidden="true" class="lucide lucide-map-pin w-3.5 h-3.5 text-olive"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                Kathmandu, Nepal
+              </span>
+              <span class="font-medium text-olive">Master’s in STEAM Education</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT ME SECTION -->
+    <section id="about" class="scroll-mt-28 rounded-3xl bg-sand/75 border border-charcoal/12 p-7 sm:p-11 space-y-6">
+      <div class="flex flex-wrap items-center justify-between gap-2">
+        <span class="text-[11px] uppercase tracking-[0.22em] text-olive font-semibold">About Me</span>
+        <span class="text-xs text-muted">Computer Science × STEAM Education</span>
+      </div>
+
+      <h2 class="font-serif text-3xl sm:text-4xl text-charcoal font-normal">
+        Bridging Systems Thinking with Human-Centered Learning
+      </h2>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 text-sm sm:text-base text-muted leading-relaxed">
+        <div class="lg:col-span-6 space-y-4">
+          <p>
+            With a Bachelor of Science in Computer Science and Information Technology (BSc CSIT) from <strong class="text-charcoal font-semibold">Nepathya College, Tribhuvan University</strong>, my academic background brings together structured computing logic and collaborative student leadership.
+          </p>
+          <p>
+            Through my work in <strong class="text-charcoal font-semibold">teaching, coding instruction, curriculum design, and educational program coordination</strong>, I discovered that technology alone does not create meaningful learning—what truly matters is how learners use knowledge to question, connect ideas, and create solutions.
+          </p>
+        </div>
+        <div class="lg:col-span-6 space-y-4">
+          <p>
+            These classroom and mentorship experiences deepened my commitment to <strong class="text-charcoal font-semibold">inquiry-based learning, interdisciplinary education, creativity, and learner-centered pedagogy</strong>, inspiring my graduate studies in STEAM Education at Kathmandu University School of Education.
+          </p>
+          <div class="p-5 rounded-2xl bg-cream border border-charcoal/10 text-charcoal text-sm leading-relaxed">
+            My goal is to contribute to meaningful educational transformation through <strong class="text-olive">STEAM learning, curriculum development, digital learning, and education research</strong>.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- STEAM PHILOSOPHY SECTION -->
+    <section id="philosophy" class="scroll-mt-28 space-y-8">
+      <div class="max-w-3xl space-y-3">
+        <span class="text-[11px] uppercase tracking-[0.22em] text-olive font-semibold">Pedagogical Philosophy</span>
+        <blockquote class="font-serif text-3xl sm:text-4xl text-charcoal leading-snug font-normal">
+          “Learning should not stop at <span class="italic">‘How do I do this?’</span> It should begin with <span class="italic text-olive">‘Why does this matter?’</span>”
+        </blockquote>
+        <p class="text-sm sm:text-base text-muted leading-relaxed pt-1">
+          Rather than treating projects as step-by-step checklists, I design learning spaces where students understand the purpose behind their work, exercise creative agency, experiment openly, and treat mistakes as part of discovery.
+        </p>
+      </div>
+
+      <!-- Five-Stage Inquiry Cycle (No Numeric Badges) -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4">
+        <div class="rounded-2xl bg-sand/70 border border-charcoal/12 p-5 space-y-2.5">
+          <div class="flex items-center justify-between">
+            <span class="text-[11px] uppercase tracking-[0.18em] text-olive font-semibold">Inquiry</span>
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="help-circle" aria-hidden="true" class="lucide lucide-help-circle w-4 h-4 text-olive"><circle cx="12" cy="12" r="10"></circle><path d="M9 9.5a3 2.5 0 016 0c0 2-2 2-3 3.5"></path><path d="M12 17h.01"></path></svg>
+          </div>
+          <h3 class="font-serif text-xl text-charcoal">Question</h3>
+          <p class="text-xs text-muted leading-relaxed">Spark curiosity by asking <em>why</em> a concept matters and framing meaningful real-world questions.</p>
+        </div>
+
+        <div class="rounded-2xl bg-sand/70 border border-charcoal/12 p-5 space-y-2.5">
+          <div class="flex items-center justify-between">
+            <span class="text-[11px] uppercase tracking-[0.18em] text-olive font-semibold">Discovery</span>
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="compass" aria-hidden="true" class="lucide lucide-compass w-4 h-4 text-olive"><circle cx="12" cy="12" r="10"></circle><path d="m16.24 7.76-1.804 5.411a2 2 0 0 1-1.265 1.265L7.76 16.24l1.804-5.411a2 2 0 0 1 1.265-1.265z"></path></svg>
+          </div>
+          <h3 class="font-serif text-xl text-charcoal">Explore</h3>
+          <p class="text-xs text-muted leading-relaxed">Investigate tools, patterns, and ideas openly without fear of making mistakes.</p>
+        </div>
+
+        <div class="rounded-2xl bg-sand/70 border border-charcoal/12 p-5 space-y-2.5">
+          <div class="flex items-center justify-between">
+            <span class="text-[11px] uppercase tracking-[0.18em] text-olive font-semibold">Expression</span>
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="sparkles" aria-hidden="true" class="lucide lucide-sparkles w-4 h-4 text-olive"><path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z"></path><path d="M20 2v4"></path><path d="M22 4h-4"></path><circle cx="4" cy="20" r="2"></circle></svg>
+          </div>
+          <h3 class="font-serif text-xl text-charcoal">Create</h3>
+          <p class="text-xs text-muted leading-relaxed">Make authentic design choices to build prototypes, stories, and creative artifacts.</p>
+        </div>
+
+        <div class="rounded-2xl bg-sand/70 border border-charcoal/12 p-5 space-y-2.5">
+          <div class="flex items-center justify-between">
+            <span class="text-[11px] uppercase tracking-[0.18em] text-olive font-semibold">Synthesis</span>
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="git-merge" aria-hidden="true" class="lucide lucide-git-merge w-4 h-4 text-olive"><circle cx="18" cy="18" r="3"></circle><circle cx="6" cy="6" r="3"></circle><path d="M6 21V9a9 9 0 0 0 9 9"></path></svg>
+          </div>
+          <h3 class="font-serif text-xl text-charcoal">Connect</h3>
+          <p class="text-xs text-muted leading-relaxed">Link science, technology, engineering, arts, and mathematics to lived human experiences.</p>
+        </div>
+
+        <div class="rounded-2xl bg-sand/70 border border-charcoal/12 p-5 space-y-2.5 sm:col-span-2 lg:col-span-1">
+          <div class="flex items-center justify-between">
+            <span class="text-[11px] uppercase tracking-[0.18em] text-olive font-semibold">Growth</span>
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="book-open-check" aria-hidden="true" class="lucide lucide-book-open-check w-4 h-4 text-olive"><path d="M12 5v16"></path><path d="m16 12 2 2 4-4"></path><path d="M22 6V5a2 2 0 00-1.999-2L16 3.002A5 5 0 0012 5a5 5 0 00-4-2H4a2 2 0 00-2 2v12a2 2 0 001.999 2H8a5 5 0 014 2 5 5 0 014-2h4.001A2 2 0 0022 17v-1.344"></path></svg>
+          </div>
+          <h3 class="font-serif text-xl text-charcoal">Reflect</h3>
+          <p class="text-xs text-muted leading-relaxed">Evaluate what worked, iterate thoughtfully, and articulate deeper understanding.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ACADEMICS & RESEARCH SECTION -->
+    <section id="academics" class="scroll-mt-28 space-y-8">
+      <div class="border-b border-charcoal/15 pb-4">
+        <span class="text-[11px] uppercase tracking-[0.22em] text-olive font-semibold">Education &amp; Scholarship</span>
+        <h2 class="font-serif text-3xl sm:text-4xl text-charcoal mt-1 font-normal">Academic Background &amp; Research Interests</h2>
+      </div>
+
+      <!-- Two Degree Cards (Clean, No Scholarship / Robo War / KIST +2 Bullets) -->
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <article class="rounded-3xl bg-sand/85 border border-charcoal/15 p-7 sm:p-8 space-y-3">
+          <div class="flex items-center justify-between gap-2">
+            <span class="px-3 py-1 rounded-full bg-olive text-cream text-xs font-medium">2026 – 2028</span>
+            <span class="text-[11px] uppercase tracking-wider text-olive font-semibold">Graduate Studies</span>
+          </div>
+          <h3 class="font-serif text-2xl text-charcoal">Master’s in STEAM Education</h3>
+          <p class="text-sm font-medium text-charcoal/85">Kathmandu University — School of Education</p>
+          <p class="text-xs sm:text-sm text-muted leading-relaxed pt-1">
+            Focusing on inquiry-based pedagogy, interdisciplinary curriculum development, digital learning environments, and qualitative education research.
+          </p>
+        </article>
+
+        <article class="rounded-3xl bg-sand/65 border border-charcoal/12 p-7 sm:p-8 space-y-3">
+          <div class="flex items-center justify-between gap-2">
+            <span class="px-3 py-1 rounded-full bg-cream text-charcoal text-xs font-medium border border-charcoal/12">2021 – 2025</span>
+            <span class="text-[11px] uppercase tracking-wider text-muted font-semibold">Undergraduate Degree</span>
+          </div>
+          <h3 class="font-serif text-2xl text-charcoal">Bachelor of Science in Computer Science &amp; Information Technology (BSc CSIT)</h3>
+          <p class="text-sm font-medium text-charcoal/85">Nepathya College, Tribhuvan University</p>
+          <p class="text-xs sm:text-sm text-muted leading-relaxed pt-1">
+            Built strong foundations in computer science, human-computer interaction, software systems, and collaborative academic leadership.
+          </p>
+        </article>
+      </div>
+
+      <!-- Research & Inquiry Interests (With Teaching & Curriculum Path block removed below it) -->
+      <div class="rounded-3xl bg-cream border border-charcoal/15 p-7 sm:p-9 space-y-5">
+        <div class="space-y-1">
+          <span class="text-[11px] uppercase tracking-[0.2em] text-olive font-semibold">Scholarly Focus</span>
+          <h3 class="font-serif text-2xl text-charcoal">Research &amp; Inquiry Interests</h3>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-5 text-xs sm:text-sm">
+          <div class="p-5 rounded-2xl bg-sand/60 border border-charcoal/10 space-y-2">
+            <h4 class="font-serif text-lg text-charcoal">Inquiry-Based STEAM Pedagogy</h4>
+            <p class="text-muted leading-relaxed">Investigating how open-ended questioning and creative design tasks foster deeper conceptual understanding among young learners.</p>
+          </div>
+          <div class="p-5 rounded-2xl bg-sand/60 border border-charcoal/10 space-y-2">
+            <h4 class="font-serif text-lg text-charcoal">Learner-Centered Curriculum &amp; LMS Design</h4>
+            <p class="text-muted leading-relaxed">Studying how digital learning platforms and structured curricula can better support educator workflows and student agency.</p>
+          </div>
+          <div class="p-5 rounded-2xl bg-sand/60 border border-charcoal/10 space-y-2">
+            <h4 class="font-serif text-lg text-charcoal">Inclusive Digital &amp; Creative Computing</h4>
+            <p class="text-muted leading-relaxed">Exploring accessible pathways that empower girls and underrepresented youth in Nepal to become confident creators with technology.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROFESSIONAL EXPERIENCE SECTION (Clean Role Headers, Zero JD Bullets) -->
+    <section id="experience" class="scroll-mt-28 space-y-8">
+      <div class="border-b border-charcoal/15 pb-4">
+        <span class="text-[11px] uppercase tracking-[0.22em] text-olive font-semibold">Teaching &amp; Curriculum Roles</span>
+        <h2 class="font-serif text-3xl sm:text-4xl text-charcoal mt-1 font-normal">Professional Experience</h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <!-- Codemantra (Role, Organization & Dates Only) -->
+        <article class="rounded-3xl bg-sand/85 border border-charcoal/15 p-7 sm:p-8 flex flex-col justify-between space-y-4">
+          <div class="space-y-2">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <span class="text-[11px] uppercase tracking-[0.18em] text-olive font-semibold">Ed-Tech Curriculum &amp; Instruction</span>
+              <span class="px-3.5 py-1 rounded-full bg-olive text-cream text-xs font-medium">Aug 2024 – Oct 2025</span>
+            </div>
+            <h3 class="font-serif text-2xl text-charcoal pt-1">Coding Instructor &amp; Curriculum Designer</h3>
+            <p class="text-sm font-medium text-charcoal/85">Codemantra</p>
+          </div>
+        </article>
+
+        <!-- Mero Coding Class (Role, Organization & Dates Only) -->
+        <article class="rounded-3xl bg-sand/65 border border-charcoal/12 p-7 sm:p-8 flex flex-col justify-between space-y-4">
+          <div class="space-y-2">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <span class="text-[11px] uppercase tracking-[0.18em] text-olive font-semibold">Coding Instruction</span>
+              <span class="px-3.5 py-1 rounded-full bg-cream text-charcoal text-xs font-medium border border-charcoal/12">Coding Educator</span>
+            </div>
+            <h3 class="font-serif text-2xl text-charcoal pt-1">Coding Instructor</h3>
+            <p class="text-sm font-medium text-charcoal/85">Mero Coding Class</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- MENTORSHIP & WORKSHOPS SHOWCASE (Hour of Code + Introduction to Design Thinking) -->
+    <section id="mentorship" class="scroll-mt-28 space-y-8">
+      <div class="border-b border-charcoal/15 pb-4">
+        <span class="text-[11px] uppercase tracking-[0.22em] text-olive font-semibold">Community Outreach &amp; Facilitation</span>
+        <h2 class="font-serif text-3xl sm:text-4xl text-charcoal mt-1 font-normal">Mentorship &amp; Workshops</h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+        <!-- Hour of Code Card -->
+        <article class="rounded-3xl bg-sand/80 border border-charcoal/12 overflow-hidden flex flex-col">
+          <div class="aspect-[16/10] bg-sandDark overflow-hidden border-b border-charcoal/10">
+            <img src="https://drive.google.com/thumbnail?id=15Ox8J0SKD1nE6Ez0xuBCWjbp0lF4kkC3&amp;sz=w1200" data-fallback="https://lh3.googleusercontent.com/d/15Ox8J0SKD1nE6Ez0xuBCWjbp0lF4kkC3" onerror="handleDriveImageFallback(this, 'Hour of Code Mentorship')" alt="Hour of Code Mentorship with Grade 9 Students" class="w-full h-full object-cover">
+          </div>
+          <div class="p-7 space-y-3 flex-1 flex flex-col justify-between">
+            <div class="space-y-2">
+              <span class="text-[11px] uppercase tracking-[0.18em] text-olive font-semibold">Mentorship • Grade 9 Outreach</span>
+              <h3 class="font-serif text-2xl text-charcoal">Hour of Code &amp; Digital Literacy</h3>
+              <p class="text-xs sm:text-sm text-muted leading-relaxed">
+                Mentored Grade 9 students through interactive Hour of Code sessions, internet safety workshops, and early technology career guidance to build foundational computational confidence.
+              </p>
+            </div>
+          </div>
+        </article>
+
+        <!-- Introduction to Design Thinking Card -->
+        <article class="rounded-3xl bg-sand/80 border border-charcoal/12 overflow-hidden flex flex-col">
+          <div class="aspect-[16/10] bg-sandDark overflow-hidden border-b border-charcoal/10">
+            <img src="https://drive.google.com/thumbnail?id=1ufqwJzJPYLeWWSEfTk1ct7NdfyQl-I6t&amp;sz=w1200" data-fallback="https://lh3.googleusercontent.com/d/1ufqwJzJPYLeWWSEfTk1ct7NdfyQl-I6t" onerror="handleDriveImageFallback(this, 'Introduction to Design Thinking')" alt="Introduction to Design Thinking Workshop at Nepathya College" class="w-full h-full object-cover">
+          </div>
+          <div class="p-7 space-y-3 flex-1 flex flex-col justify-between">
+            <div class="space-y-2">
+              <span class="text-[11px] uppercase tracking-[0.18em] text-olive font-semibold">Workshop Facilitation • Human-Centered Design</span>
+              <h3 class="font-serif text-2xl text-charcoal">Introduction to Design Thinking</h3>
+              <p class="text-xs sm:text-sm text-muted leading-relaxed">
+                Facilitated a hands-on Design Thinking workshop guiding university students through empathy mapping, problem framing, creative ideation, and user-centered prototyping.
+              </p>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- LEADERSHIP EXPERIENCES & FELLOWSHIPS (Includes WLiT Fellowship + CSITAN & Nepathya Flipbooks) -->
+    <section id="leadership" class="scroll-mt-28 space-y-8">
+      <div class="border-b border-charcoal/15 pb-4">
+        <span class="text-[11px] uppercase tracking-[0.22em] text-olive font-semibold">Governance, Mentorship &amp; Empowerment</span>
+        <h2 class="font-serif text-3xl sm:text-4xl text-charcoal mt-1 font-normal">Leadership Experiences &amp; Fellowships</h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <!-- CSITAN Rupandehi -->
+        <article class="rounded-3xl bg-sand/85 border border-charcoal/15 p-7 flex flex-col justify-between space-y-5">
+          <div class="space-y-3">
+            <span class="inline-block px-3 py-1 rounded-full bg-cream text-[11px] font-semibold text-olive border border-charcoal/10">2024 – 2025</span>
+            <h3 class="font-serif text-2xl text-charcoal">President — CSITAN Rupandehi</h3>
+            <p class="text-xs sm:text-sm text-muted leading-relaxed">
+              Led the CSIT Association of Nepal (Rupandehi) executive committee, spearheading technical bootcamps, academic symposia, and peer learning initiatives connecting students with mentors.
+            </p>
+          </div>
+          <div class="pt-3 border-t border-charcoal/10">
+            <a href="https://heyzine.com/flip-book/b712a54a68.html" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-xs uppercase tracking-[0.15em] font-semibold text-olive hover:text-charcoal transition">
+              <span>View Tenure Report (Flipbook)</span>
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="arrow-up-right" aria-hidden="true" class="lucide lucide-arrow-up-right w-4 h-4"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg>
+            </a>
+          </div>
+        </article>
+
+        <!-- WLiT Fellowship (Added per user request) -->
+        <article class="rounded-3xl bg-sand/85 border border-charcoal/15 p-7 flex flex-col justify-between space-y-5">
+          <div class="space-y-3">
+            <span class="inline-block px-3 py-1 rounded-full bg-olive text-cream text-[11px] font-semibold">July 2023 – April 2024</span>
+            <h3 class="font-serif text-2xl text-charcoal">Fellow — Women Leaders in Technology (WLiT)</h3>
+            <p class="text-xs sm:text-sm text-muted leading-relaxed">
+              Completed a 9-month leadership and technology empowerment fellowship focused on technical mentorship, collaborative project building, and community outreach to inspire young women in computing and STEAM.
+            </p>
+          </div>
+          <div class="pt-3 border-t border-charcoal/10 text-xs uppercase tracking-[0.15em] font-semibold text-olive">
+            Leadership &amp; Youth Tech Mentorship
+          </div>
+        </article>
+
+        <!-- Nepathya Students Council -->
+        <article class="rounded-3xl bg-sand/85 border border-charcoal/15 p-7 flex flex-col justify-between space-y-5">
+          <div class="space-y-3">
+            <span class="inline-block px-3 py-1 rounded-full bg-cream text-[11px] font-semibold text-olive border border-charcoal/10">2023 – 2024</span>
+            <h3 class="font-serif text-2xl text-charcoal">President — Nepathya Students Council</h3>
+            <p class="text-xs sm:text-sm text-muted leading-relaxed">
+              Directed student-led educational workshops, Design Thinking sessions, and campus community programs fostering collaborative leadership and holistic student development.
+            </p>
+          </div>
+          <div class="pt-3 border-t border-charcoal/10">
+            <a href="https://heyzine.com/flip-book/a5bb400fb8.html" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-xs uppercase tracking-[0.15em] font-semibold text-olive hover:text-charcoal transition">
+              <span>View Council Report (Flipbook)</span>
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="arrow-up-right" aria-hidden="true" class="lucide lucide-arrow-up-right w-4 h-4"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg>
+            </a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- SKILLS & COMPETENCIES SECTION (Clean Curated Competencies Only) -->
+    <section id="competencies" class="scroll-mt-28 space-y-8">
+      <div class="border-b border-charcoal/15 pb-4">
+        <span class="text-[11px] uppercase tracking-[0.22em] text-olive font-semibold">Pedagogy, Design &amp; Coordination</span>
+        <h2 class="font-serif text-3xl sm:text-4xl text-charcoal mt-1 font-normal">Skills &amp; Competencies</h2>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+        <div class="rounded-2xl bg-sand/70 border border-charcoal/12 p-6 space-y-2">
+          <span class="text-[10px] uppercase tracking-[0.18em] text-olive font-semibold">Pedagogy</span>
+          <h3 class="font-serif text-xl text-charcoal">Inquiry-Based Curriculum Design</h3>
+          <p class="text-xs text-muted leading-relaxed">Structuring learner-centered STEAM modules centered on questioning, exploration, creation, and reflection.</p>
+        </div>
+
+        <div class="rounded-2xl bg-sand/70 border border-charcoal/12 p-6 space-y-2">
+          <span class="text-[10px] uppercase tracking-[0.18em] text-olive font-semibold">Facilitation</span>
+          <h3 class="font-serif text-xl text-charcoal">Workshop Facilitation &amp; Mentorship</h3>
+          <p class="text-xs text-muted leading-relaxed">Leading interactive sessions in coding literacy, Design Thinking, and student leadership development.</p>
+        </div>
+
+        <div class="rounded-2xl bg-sand/70 border border-charcoal/12 p-6 space-y-2">
+          <span class="text-[10px] uppercase tracking-[0.18em] text-olive font-semibold">Learning Systems</span>
+          <h3 class="font-serif text-xl text-charcoal">LMS Design &amp; Curriculum Mapping</h3>
+          <p class="text-xs text-muted leading-relaxed">Aligning educational workflows, curriculum progressions, and digital classroom usability.</p>
+        </div>
+
+        <div class="rounded-2xl bg-sand/70 border border-charcoal/12 p-6 space-y-2">
+          <span class="text-[10px] uppercase tracking-[0.18em] text-olive font-semibold">Visual Design</span>
+          <h3 class="font-serif text-xl text-charcoal">Figma, Canva &amp; Adobe Illustrator</h3>
+          <p class="text-xs text-muted leading-relaxed">Creating thoughtful visual learning aids, presentation decks, and human-centered prototypes.</p>
+        </div>
+
+        <div class="rounded-2xl bg-sand/70 border border-charcoal/12 p-6 space-y-2">
+          <span class="text-[10px] uppercase tracking-[0.18em] text-olive font-semibold">Educational Tech</span>
+          <h3 class="font-serif text-xl text-charcoal">AI Tools for Education</h3>
+          <p class="text-xs text-muted leading-relaxed">Integrating ethical AI tools for lesson ideation, research synthesis, and digital literacy.</p>
+        </div>
+
+        <div class="rounded-2xl bg-sand/70 border border-charcoal/12 p-6 space-y-2">
+          <span class="text-[10px] uppercase tracking-[0.18em] text-olive font-semibold">Scholarship</span>
+          <h3 class="font-serif text-xl text-charcoal">Documentation &amp; Reporting</h3>
+          <p class="text-xs text-muted leading-relaxed">Authoring curriculum guides, reflective teaching notes, and comprehensive tenure reports.</p>
+        </div>
+
+        <div class="rounded-2xl bg-sand/70 border border-charcoal/12 p-6 space-y-2">
+          <span class="text-[10px] uppercase tracking-[0.18em] text-olive font-semibold">Operations</span>
+          <h3 class="font-serif text-xl text-charcoal">Project Management &amp; Event Execution</h3>
+          <p class="text-xs text-muted leading-relaxed">Coordinating multi-day workshops, academic programs, and cross-functional student teams.</p>
+        </div>
+
+        <div class="rounded-2xl bg-sand/70 border border-charcoal/12 p-6 space-y-2">
+          <span class="text-[10px] uppercase tracking-[0.18em] text-olive font-semibold">Mindset</span>
+          <h3 class="font-serif text-xl text-charcoal">Collaborative Learning &amp; Adaptability</h3>
+          <p class="text-xs text-muted leading-relaxed">Cultivating supportive learning communities that welcome experimentation and continuous growth.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT & FOOTER SECTION -->
+    <section id="contact" class="scroll-mt-28">
+      <div class="rounded-3xl bg-olive text-cream p-8 sm:p-12 shadow-lg space-y-10">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+          <div class="lg:col-span-7 space-y-3">
+            <p class="text-[11px] uppercase tracking-[0.24em] text-sand/80">STEAM Education • Curriculum Design • Digital Learning</p>
+            <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-normal leading-tight">
+              Let’s build <span class="italic">inquiry-driven</span> learning experiences together.
+            </h2>
+          </div>
+
+          <div class="lg:col-span-5 space-y-4 lg:text-right">
+            <p class="text-sm text-cream/85">
+              Open to collaborations in STEAM curriculum design, educational workshops, and academic research.
+            </p>
+            <div class="flex flex-wrap lg:justify-end gap-3">
+              <button onclick="copyText('kritimakhanal77@gmail.com')" class="px-5 py-2.5 rounded-full bg-cream text-charcoal text-xs uppercase tracking-[0.16em] font-semibold hover:bg-sand transition cursor-pointer">
+                Copy Email
+              </button>
+              <a href="https://www.linkedin.com/in/kritimakhanal/" target="_blank" rel="noopener noreferrer" class="px-5 py-2.5 rounded-full border border-cream/40 text-cream text-xs uppercase tracking-[0.16em] font-medium hover:bg-cream/10 transition inline-flex items-center gap-1.5">
+                <span>LinkedIn</span>
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="arrow-up-right" aria-hidden="true" class="lucide lucide-arrow-up-right w-3.5 h-3.5"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="pt-6 border-t border-cream/20 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 text-xs text-cream/85">
+          <div class="flex flex-wrap items-center gap-3 sm:gap-4">
+            <span class="font-serif italic text-base text-cream">Kritima Khanal</span>
+            <span>•</span>
+            <span>kritimakhanal77@gmail.com</span>
+            <span>•</span>
+            <span>+977 9766727285</span>
+          </div>
+          <div class="flex flex-wrap items-center gap-4 text-[11px] uppercase tracking-wider">
+            <a href="#about" class="hover:text-white">About</a>
+            <a href="#academics" class="hover:text-white">Academics</a>
+            <a href="#experience" class="hover:text-white">Experience</a>
+            <a href="#mentorship" class="hover:text-white">Mentorship</a>
+            <a href="#leadership" class="hover:text-white">Leadership</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FLOATING COPY FULL HTML BUTTON (Strips itself when copied for GitHub index.html) -->
+
+  <!-- TOAST NOTIFICATION -->
+
+  <script>
+    // Multi-endpoint Google Drive image loader with clean SVG fallback
+    function handleDriveImageFallback(img, label) {
+      const fallbackUrl = img.getAttribute('data-fallback');
+      if (fallbackUrl && img.src !== fallbackUrl) {
+        img.src = fallbackUrl;
+        return;
+      }
+      img.onerror = null;
+      const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+        <rect width="800" height="600" fill="#EBE5DC"/>
+        <text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" font-family="Georgia, serif" font-size="28" fill="#2F3A2B">${label}</text>
+      </svg>`;
+      img.src = 'data:image/svg+xml;charset=UTF-8,' + encodeURIComponent(svg);
+    }
+
+    function toggleMobileMenu() {
+      const menu = document.getElementById('mobileMenu');
+      menu.classList.toggle('hidden');
+    }
+
+    function showToast(message) {
+      const toast = document.getElementById('toastBox');
+      document.getElementById('toastText').textContent = message;
+      toast.classList.remove('hidden');
+      toast.classList.add('flex');
+      lucide.createIcons();
+      setTimeout(() => {
+        toast.classList.add('hidden');
+        toast.classList.remove('flex');
+      }, 3200);
+    }
+
+    function copyText(text) {
+      const temp = document.createElement('textarea');
+      temp.value = text;
+      document.body.appendChild(temp);
+      temp.select();
+      document.execCommand('copy');
+      document.body.removeChild(temp);
+      showToast('Copied: ' + text);
+    }
+
+    // Copies standalone HTML without the floating "Copy Full HTML" button or toast bar
+    function copyCleanFullHtml() {
+      const docClone = document.documentElement.cloneNode(true);
+      const exportBar = docClone.querySelector('#exportHelperBar');
+      const toastBox = docClone.querySelector('#toastBox');
+      if (exportBar) exportBar.remove();
+      if (toastBox) toastBox.remove();
+
+      const fullHtml = '<!DOCTYPE html>\n' + docClone.outerHTML;
+      const temp = document.createElement('textarea');
+      temp.value = fullHtml;
+      document.body.appendChild(temp);
+      temp.select();
+      document.execCommand('copy');
+      document.body.removeChild(temp);
+      showToast('Clean standalone HTML copied — ready to paste into GitHub index.html!');
+    }
+
+    window.addEventListener('DOMContentLoaded', () => {
+      lucide.createIcons();
+    });
+  </script>
+
+</body></html>
